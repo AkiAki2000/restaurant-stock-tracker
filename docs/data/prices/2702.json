@@ -1694,5 +1694,12 @@
     "shares_outstanding": 132958653,
     "market_cap": 1335569669385,
     "source": "daily_fetch"
+  },
+  {
+    "date": "2026-12-02",
+    "close": 10210.0,
+    "shares_outstanding": 132958653,
+    "market_cap": 1357507847130,
+    "source": "daily_fetch"
   }
 ]
