@@ -11,5 +11,18 @@
     "unit": "JPY",
     "url": "https://www.release.tdnet.info/inbs/081220260910534371.zip",
     "source": "tdnet_xbrl"
+  },
+  {
+    "date": "2026-12-10",
+    "document_name": "決算短信〔日本基準〕（連結）",
+    "fiscal_year_end": "2026-10-31",
+    "net_sales": 258793000000,
+    "operating_income": 4062000000,
+    "ordinary_income": 4975000000,
+    "net_income": 1819000000,
+    "eps": 22.88,
+    "unit": "JPY",
+    "url": "https://www.release.tdnet.info/inbs/081220261209594109.zip",
+    "source": "tdnet_xbrl"
   }
 ]
