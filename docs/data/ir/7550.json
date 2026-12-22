@@ -78,5 +78,21 @@
     "url": "",
     "note": "自動取得値の変化を検知して自動記録。自社株買い・処分・分割・IR訂正等の可能性があるため、根拠となる適時開示を確認して note を更新してください。",
     "source": "auto"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "M&A・提携",
+    "title": "米国子会社の新規防衛案件の受注に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261222500646.pdf",
+    "note": "",
+    "source": "tdnet_auto"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "M&A・提携",
+    "title": "当社連結子会社(株式会社ココスジャパン)における不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599592.pdf",
+    "note": "",
+    "source": "tdnet_auto"
   }
 ]
