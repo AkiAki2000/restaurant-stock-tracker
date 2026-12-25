@@ -1816,9 +1816,9 @@
   },
   {
     "date": "2026-12-25",
-    "close": 4375.0,
+    "close": 4360.0,
     "shares_outstanding": 19699696,
-    "market_cap": 86186170000,
+    "market_cap": 85890674560,
     "source": "daily_fetch"
   }
 ]
